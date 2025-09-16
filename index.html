@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UyJoy.uz — Uy-joylar bozori</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1> UyJoy.uz</h1>
+        <p>Orzu qilgan uyingizni toping!</p>
+    </header>
+
+    <main>
+        <section class="filters">
+            <h3> Qidiruv filtrlari</h3>
+            <div>
+                <label>Narx (ming so'm):</label>
+                <input type="number" id="min-price" placeholder="Min" min="0">
+                <input type="number" id="max-price" placeholder="Max" min="0">
+            </div>
+            <div>
+                <label>Xonalar soni:</label>
+                <select id="rooms">
+                    <option value="">Barchasi</option>
+                    <option value="1">1 xona</option>
+                    <option value="2">2 xona</option>
+                    <option value="3">3 xona</option>
+                    <option value="4+">4+ xona</option>
+                </select>
+            </div>
+            <div>
+                <label>Joylashuv:</label>
+                <select id="location">
+                    <option value="">Barchasi</option>
+                    <option value="Toshkent">Toshkent</option>
+                    <option value="Samarqand">Samarqand</option>
+                    <option value="Buxoro">Buxoro</option>
+                    <option value="Namangan">Namangan</option>
+                </select>
+            </div>
+            <button id="apply-filters">Qidirish</button>
+        </section>
+
+        <section class="properties" id="properties-container">
+   
+        </section>
+    </main>
+
+    <div id="property-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modal-details"></div>
+            <button id="contact-btn"> Bog'lanish uchun raqamni ko'rsatish</button>
+            <p id="phone-number" style="display:none; font-weight:bold; color:#27ae60;"> 97-377-1191</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
